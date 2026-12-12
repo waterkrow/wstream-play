@@ -1,8 +1,8 @@
 {
-  "versionCode": 172,
-  "versionName": "0.6.11",
-  "downloadUrl": "https://github.com/waterkrow/wstream-play/releases/download/v0.6.11-172/wstream.apk",
-  "size": 13885765,
-  "sha256": "f76d12c570709765e100c5644ff79d635724b6a24ee5bd46baf5ae9ed89d2f36",
-  "notes": "wStream 0.6.11: 간결한 3탭 화면과 설정 바로가기를 추가하고, 업데이트 화면을 열면 자동으로 새 버전을 확인합니다."
+  "versionCode": 173,
+  "versionName": "0.6.12",
+  "downloadUrl": "https://github.com/waterkrow/wstream-play/releases/download/v0.6.12-173/wstream.apk",
+  "size": 13888045,
+  "sha256": "8b1f30dc6e93bf420b3201cc6b7704e383ec0ed46f63e6fa7a77a6e4910c31e0",
+  "notes": "티맵 자동 안전운행 버튼의 탐색 상태와 종료 이유를 기록하고, 클릭 후 실제 진입을 확인하며 실패 시 재시도합니다."
 }

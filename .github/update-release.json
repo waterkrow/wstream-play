@@ -1,6 +1,6 @@
 {
-  "bundleUrl": "https://sdmntprkoreacentral.oaiusercontent.com/files/00000000-cedc-8206-9f93-51c8370b9e1a/raw?se=2026-11-06T15%3A56%3A27Z&sp=r&sv=2026-02-06&sr=b&scid=755bd90f-08db-458f-9d3f-a5ebf9c12392&skoid=3e273c3d-5ea1-4088-9e18-79685531b184&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-11-06T03%3A13%3A17Z&ske=2026-11-07T03%3A13%3A17Z&sks=b&skv=2026-02-06&sig=wWTtosvmzIfQQpvzIFlvIMX8tkcKs5AreU7E56Fy2%2Bc%3D",
-  "versionCode": 172,
-  "sha256": "f76d12c570709765e100c5644ff79d635724b6a24ee5bd46baf5ae9ed89d2f36",
-  "notes": "wStream 0.6.11: 간결한 3탭 화면과 설정 바로가기를 추가하고, 업데이트 화면을 열면 자동으로 새 버전을 확인합니다."
+  "bundleUrl": "https://sdmntprkoreacentral.oaiusercontent.com/files/00000000-4a4c-8206-858f-cb8c47b5c892/raw?se=2026-12-12T01%3A46%3A56Z&sp=r&sv=2026-06-06&sr=b&scid=e01b072b-cca4-496d-8cc1-a0edb2541d32&skoid=3e273c3d-5ea1-4088-9e18-79685531b184&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-12T00%3A38%3A38Z&ske=2026-12-13T00%3A38%3A38Z&sks=b&skv=2026-06-06&sig=ssWd7/AYaTePowGJNQDwQrsRlluNL/KxGt2FlXHZfT0%3D",
+  "versionCode": 173,
+  "sha256": "8b1f30dc6e93bf420b3201cc6b7704e383ec0ed46f63e6fa7a77a6e4910c31e0",
+  "notes": "티맵 자동 안전운행 버튼의 탐색 상태와 종료 이유를 기록하고, 클릭 후 실제 진입을 확인하며 실패 시 재시도합니다."
 }

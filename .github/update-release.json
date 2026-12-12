@@ -1,6 +1,6 @@
 {
-  "bundleUrl": "https://sdmntprkoreacentral.oaiusercontent.com/files/00000000-4a4c-8206-858f-cb8c47b5c892/raw?se=2026-12-12T01%3A46%3A56Z&sp=r&sv=2026-06-06&sr=b&scid=e01b072b-cca4-496d-8cc1-a0edb2541d32&skoid=3e273c3d-5ea1-4088-9e18-79685531b184&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-12T00%3A38%3A38Z&ske=2026-12-13T00%3A38%3A38Z&sks=b&skv=2026-06-06&sig=ssWd7/AYaTePowGJNQDwQrsRlluNL/KxGt2FlXHZfT0%3D",
-  "versionCode": 173,
-  "sha256": "8b1f30dc6e93bf420b3201cc6b7704e383ec0ed46f63e6fa7a77a6e4910c31e0",
-  "notes": "티맵 자동 안전운행 버튼의 탐색 상태와 종료 이유를 기록하고, 클릭 후 실제 진입을 확인하며 실패 시 재시도합니다."
+  "bundleUrl": "https://sdmntprkoreacentral.oaiusercontent.com/files/00000000-8bd8-8206-98f2-6492e4eb2b01/raw?se=2026-12-12T11%3A23%3A39Z&sp=r&sv=2026-06-06&sr=b&scid=6715e181-90da-4165-861f-c2d185748c81&skoid=3e273c3d-5ea1-4088-9e18-79685531b184&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-11T23%3A02%3A38Z&ske=2026-12-12T23%3A02%3A38Z&sks=b&skv=2026-06-06&sig=/IOgnyDXNhMOb5vUsj%2B340zARB6Ijv4/Ok4Ol4zp7u4%3D",
+  "versionCode": 175,
+  "sha256": "e3493fc5a65895ca2b22ef5cb5184de92d35c740af06e209ebe914f4840f82ad",
+  "notes": "가상 미러링 화면에서 두 손가락을 동시에 아래로 길게 쓸어내리면 현재 앱을 재시작합니다. 기존 지도 확대·축소 동작을 유지합니다."
 }

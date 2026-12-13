@@ -1,6 +1,6 @@
 {
-  "bundleUrl": "https://sdmntprkoreacentral.oaiusercontent.com/files/00000000-8bd8-8206-98f2-6492e4eb2b01/raw?se=2026-12-12T11%3A23%3A39Z&sp=r&sv=2026-06-06&sr=b&scid=6715e181-90da-4165-861f-c2d185748c81&skoid=3e273c3d-5ea1-4088-9e18-79685531b184&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-11T23%3A02%3A38Z&ske=2026-12-12T23%3A02%3A38Z&sks=b&skv=2026-06-06&sig=/IOgnyDXNhMOb5vUsj%2B340zARB6Ijv4/Ok4Ol4zp7u4%3D",
-  "versionCode": 175,
-  "sha256": "e3493fc5a65895ca2b22ef5cb5184de92d35c740af06e209ebe914f4840f82ad",
-  "notes": "가상 미러링 화면에서 두 손가락을 동시에 아래로 길게 쓸어내리면 현재 앱을 재시작합니다. 기존 지도 확대·축소 동작을 유지합니다."
+  "bundleUrl": "https://sdmntprkoreacentral.oaiusercontent.com/files/00000000-b25c-8206-b60e-3d97373e69a8/raw?se=2026-12-13T04%3A05%3A52Z&sp=r&sv=2026-06-06&sr=b&scid=04786b95-bc60-401b-a976-5620d52334be&skoid=3e273c3d-5ea1-4088-9e18-79685531b184&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-13T00%3A51%3A29Z&ske=2026-12-14T00%3A51%3A29Z&sks=b&skv=2026-06-06&sig=hqw9QN8w1BXEKAIesg0zVF6zx5y4f%2Bl1liWkjb/bQp0%3D",
+  "versionCode": 176,
+  "sha256": "eaf64ba7b8d5fccd7018106eb84dc9ed56eabbbe69b0909290aab8566a7202e7",
+  "notes": "티맵 자동 안전운행 및 안내창 로그를 독립 저장하고 진단 탭과 GitHub 전송에서 별도 분류로 제공합니다."
 }

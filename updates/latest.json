@@ -1,8 +1,8 @@
 {
-  "versionCode": 175,
-  "versionName": "0.6.13",
-  "downloadUrl": "https://github.com/waterkrow/wstream-play/releases/download/v0.6.13-175/wstream.apk",
-  "size": 13893449,
-  "sha256": "e3493fc5a65895ca2b22ef5cb5184de92d35c740af06e209ebe914f4840f82ad",
-  "notes": "가상 미러링 화면에서 두 손가락을 동시에 아래로 길게 쓸어내리면 현재 앱을 재시작합니다. 기존 지도 확대·축소 동작을 유지합니다."
+  "versionCode": 176,
+  "versionName": "0.6.14",
+  "downloadUrl": "https://github.com/waterkrow/wstream-play/releases/download/v0.6.14-176/wstream.apk",
+  "size": 13894469,
+  "sha256": "eaf64ba7b8d5fccd7018106eb84dc9ed56eabbbe69b0909290aab8566a7202e7",
+  "notes": "티맵 자동 안전운행 및 안내창 로그를 독립 저장하고 진단 탭과 GitHub 전송에서 별도 분류로 제공합니다."
 }
